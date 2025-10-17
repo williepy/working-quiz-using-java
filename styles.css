@@ -1,0 +1,225 @@
+/* 🌸 Coquette-Themed CSS for JS Quiz App 🌸
+   Elegant, pastel aesthetic with soft animations and rounded details.
+*/
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffe6f0 0%, #f9d2e6 50%, #fce7f3 100%);
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4a3c46;
+}
+
+#quiz-container {
+  background: #fff7fa;
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 8px 20px rgba(255, 182, 193, 0.3);
+  text-align: center;
+  max-width: 700px;
+  width: 100%;
+  border: 2px solid #f7d9e2;
+  transition: all 0.3s ease;
+}
+
+#quiz-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(255, 182, 193, 0.4);
+}
+
+/* 🩰 Header */
+header h1 {
+  color: #c94f7c;
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 0 #ffe3ed;
+}
+
+/* 💕 Progress Bar */
+#progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #ffe4ef;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+#progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #f7a7c1, #f6c3d5);
+  transition: width 0.5s ease;
+}
+
+#progress-text {
+  color: #9b617a;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* 🌷 Question Section */
+#question-container h2 {
+  font-size: 1.5em;
+  margin-bottom: 25px;
+  color: #8a4a66;
+  background: linear-gradient(90deg, #fce4ec, #f9e0e6);
+  padding: 10px;
+  border-radius: 12px;
+}
+
+/* 🍓 Options */
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option {
+  padding: 14px;
+  background: #fff0f5;
+  border: 2px solid #f8cadd;
+  border-radius: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-size: 16px;
+  color: #6b4a5e;
+  font-weight: 500;
+}
+
+.option:hover {
+  background: #ffe9f1;
+  border-color: #f29ab6;
+  transform: scale(1.02);
+  box-shadow: 0 4px 10px rgba(244, 143, 177, 0.2);
+}
+
+/* 🎯 Feedback Colors */
+.correct {
+  background: #e8f7ed !important;
+  border-color: #84c49f !important;
+  color: #2f5f45 !important;
+}
+
+.incorrect {
+  background: #ffe1e9 !important;
+  border-color: #e57373 !important;
+  color: #882b43 !important;
+}
+
+/* 🧁 Next Button */
+#next-btn {
+  background: linear-gradient(135deg, #f8a9c5, #fbcfe8);
+  color: white;
+  padding: 12px 35px;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 20px;
+  box-shadow: 0 6px 15px rgba(248, 169, 197, 0.4);
+  transition: all 0.3s ease;
+}
+
+#next-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #fca2c7, #f9bcd9);
+  box-shadow: 0 8px 20px rgba(250, 160, 200, 0.5);
+}
+
+/* ⏰ Timer */
+#timer-container {
+  margin: 25px 0;
+}
+
+#timer-bar {
+  width: 100%;
+  height: 6px;
+  background: #fde7f1;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+#timer-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #f8a9c5, #fbcfe8);
+  transition: width 1s linear;
+}
+
+#timer-text {
+  color: #d26c91;
+  font-weight: 600;
+}
+
+/* 🎀 Score Section */
+.score-circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f8c8dc, #fbd2e4);
+  margin: 25px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #6a3d52;
+  font-size: 2em;
+  box-shadow: 0 8px 20px rgba(248, 169, 197, 0.3);
+}
+
+#score-container h2 {
+  color: #c94f7c;
+  margin: 10px 0;
+}
+
+#feedback {
+  font-size: 1.1em;
+  color: #7d5068;
+  margin-bottom: 15px;
+}
+
+#high-score {
+  background: #fff0f6;
+  padding: 10px;
+  border-radius: 10px;
+  color: #c94f7c;
+  font-weight: 600;
+  border: 1px dashed #f9b8cf;
+}
+
+/* 🪞 Play Again Button */
+#score-container button {
+  background: linear-gradient(135deg, #f7a6c3, #fcd5e8);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(248, 169, 197, 0.3);
+}
+
+#score-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(248, 169, 197, 0.4);
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+  #quiz-container {
+    padding: 25px;
+  }
+  .option {
+    font-size: 14px;
+  }
+  .score-circle {
+    width: 120px;
+    height: 120px;
+  }
+}
